@@ -1,7 +1,7 @@
 # Yêu cầu cho lệnh `undone`
 
-Họ tên: ...
-Lớp: ...
+Họ tên: Phùng Văn Vượng
+Lớp: CNTT1
 
 ```text
 Mục tiêu: Thêm lệnh `undone <số>` vào app Todo để mở lại một việc đã đánh dấu xong, đưa về trạng thái chưa xong.
